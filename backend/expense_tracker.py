@@ -217,4 +217,4 @@ def delete_expense_api(eid):
 # if __name__ == "__main__":
 #     main()
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=10000)
