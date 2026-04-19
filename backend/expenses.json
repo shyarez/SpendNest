@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "date": "2026-04-19",
+    "category": "Food",
+    "description": "Pani puri",
+    "amount": 20.0
+  },
+  {
+    "id": 2,
+    "date": "2026-04-19",
+    "category": "Study",
+    "description": "Notebook",
+    "amount": 55.0
+  },
+  {
+    "id": 3,
+    "date": "2026-04-19",
+    "category": "Food",
+    "description": "Icecream",
+    "amount": 70.0
+  },
+  {
+    "id": 4,
+    "date": "2026-04-19",
+    "category": "Transport",
+    "description": "Rickshaw fare",
+    "amount": 80.0
+  },
+  {
+    "id": 5,
+    "date": "2026-03-15",
+    "category": "Study",
+    "description": "Pens",
+    "amount": 30.0
+  },
+  {
+    "id": 6,
+    "date": "2026-03-17",
+    "category": "Food",
+    "description": "Chips",
+    "amount": 100.0
+  },
+  {
+    "id": 7,
+    "date": "2026-02-10",
+    "category": "Shopping",
+    "description": "Lipstick",
+    "amount": 690.0
+  }
+]

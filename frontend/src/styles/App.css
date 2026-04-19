@@ -1,0 +1,84 @@
+/* ─── Font Imports ─── */
+@import url('https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Happy+Monkey&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ─── Reset & Base ─── */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #eef6e0; font-family: 'Poppins', sans-serif; }
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: #c0dca0; border-radius: 999px; }
+
+/* ─── Animations ─── */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes toastIn { from { transform: translateX(60px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+@keyframes floatBob {
+  0%   { transform: translateY(0) rotate(-4deg); opacity: 0; }
+  15%  { opacity: 0.85; }
+  85%  { opacity: 0.65; }
+  100% { transform: translateY(-24px) rotate(4deg); opacity: 0; }
+}
+@keyframes popIn {
+  0%   { transform: scale(0.3) rotate(-6deg); opacity: 0; }
+  65%  { transform: scale(1.05) rotate(1deg); }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.07); }
+}
+@keyframes dotBounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.5; }
+  40%           { transform: translateY(-8px); opacity: 1; }
+}
+
+/* ─── Layout Shell ─── */
+.app-shell { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: 230px; min-width: 230px; background: #f8fdf2;
+  border-right: 1px solid #d0e8b0; padding: 28px 16px;
+  position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  display: flex; flex-direction: column;
+}
+
+.main-wrap { flex: 1; min-width: 0; padding: 28px 32px; overflow-y: auto; }
+
+.page-header { margin-bottom: 28px; }
+
+/* ─── Section Headings (Happy Monkey) ─── */
+.section-heading {
+  font-family: 'Happy Monkey', cursive;
+  font-weight: 400;
+  font-size: 26px;
+  color: #3a5a20;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 1024px) {
+  .main-wrap { padding: 20px 20px; }
+}
+@media (max-width: 768px) {
+  .sidebar { display: none; }
+  .main-wrap { padding: 14px 14px 88px; }
+  .bottom-nav-wrap { display: flex !important; }
+}
+@media (min-width: 769px) {
+  .bottom-nav-wrap { display: none !important; }
+}
+
+/* ─── Grid collapses ─── */
+@media (max-width: 900px) {
+  .stats-grid   { grid-template-columns: 1fr 1fr !important; }
+  .two-col      { grid-template-columns: 1fr !important; }
+  .cat-cards    { grid-template-columns: 1fr 1fr !important; }
+  .add-grid     { grid-template-columns: 1fr !important; }
+  .monthly-top  { grid-template-columns: 1fr 1fr !important; }
+}
+@media (max-width: 560px) {
+  .stats-grid   { grid-template-columns: 1fr !important; }
+  .cat-cards    { grid-template-columns: 1fr !important; }
+  .monthly-top  { grid-template-columns: 1fr !important; }
+}
