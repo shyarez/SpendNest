@@ -50,7 +50,7 @@ export const MOCK_EXPENSES = [
 ];
 
 // ─── API Helpers ───
-const BASE = "http://localhost:5000";
+const BASE = "https://spendnest.onrender.com/";
 
 export const api = {
   getExpenses: async () => {
